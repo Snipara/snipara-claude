@@ -6,11 +6,11 @@ description: Retrieve sourced project context and reviewed memory through Snipar
 Read this plugin's `../../config.json` first. If `modules.snipara` is not true,
 stop this skill without calling Snipara. Use the plugin's native Hosted MCP
 connection named `snipara-plugin`. In account mode, native OAuth binds it to the project explicitly
-chosen in consent: call `snipara_stats` to observe that project ID, even when
+chosen in consent, plus any other project the user ticked there: call `snipara_stats` to observe the default project ID, even when
 local `project` is not configured yet. If a local runtime project is configured,
-verify that it matches the returned ID before coordinating local work. Stop on
-mismatch and use settings to reconnect or update the local profile. In project
-mode, configure the explicit project first. Never substitute another global
+verify that it matches the returned ID before coordinating local work. To work in
+another allowed project, send its slug or ID as `expected_project` with every call. For a project the connection does not allow, stop and use settings to reconnect or update the local profile. In project
+mode, configure the explicit project first; the connection stays on that one project. Never substitute another global
 connection, environment project or source.
 
 - Validate with `snipara_help` and discover exact tool names. Empty resources do

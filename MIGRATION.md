@@ -14,9 +14,9 @@ claude plugin marketplace update snipara-plugins
 claude plugin update snipara@snipara-plugins
 ```
 
-Use `/mcp` to authenticate `plugin:snipara:snipara-plugin`. Sign into Snipara and
-explicitly choose an accessible project. The account MCP URL is
-`https://api.snipara.com/mcp`. Verify the selected project using the plugin's stats.
+Use `/mcp` to authenticate `plugin:snipara:snipara-plugin`. Sign into Snipara,
+explicitly choose a default project and, if you want, tick other projects the same connection can use. The account MCP URL is
+`https://api.snipara.com/mcp`. The plugin's stats show the default project; to work in another ticked project, name it and the assistant sends it with each request, and reconnect to change your choice.
 
 Existing manually configured global MCP connections are not removed or reused as
 proof of plugin authentication. The distinct `snipara-plugin` name avoids collisions.

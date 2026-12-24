@@ -1,6 +1,13 @@
+# Claude Directory 2.2.5 — 2026-12-24
+
+- Texts now describe connections that cover several projects. In the OAuth consent the user chooses a default project and may tick other projects the same connection can use; the assistant names the target project with each request (`expected_project`), and a project that was not ticked is refused until the user reconnects and ticks it. A connection made on a project URL stays on that one project.
+- Claude Directory package 2.2.5, with release notes in `listing.json`. The native plugin stays 2.3.0; its profile version is now `2.3.0-profile.e8bac7e331cd`.
+- `VERIFICATION.md`: the Orchestrator removal note now gives the pins found in the code (Companion 9.3.0; the removed installer was `snipara-orchestrator==2.0.0`).
+- `directory-draft` and `MIGRATION.md` updated to the same wording.
+
 # 2.3.0 — 2026-11-27
 
-- Retire the **Orchestrator** module. `catalog/orchestrator/`, `skills/orchestrator/`, the Python venv runtime adapter and the pinned `snipara-orchestrator==1.13.1` installer are removed. The CLI no longer accepts `install orchestrator`, the `orchestrator <args>` verb, or `configure --orchestrator on|off`.
+- Retire the **Orchestrator** module. `catalog/orchestrator/`, `skills/orchestrator/`, the Python venv runtime adapter and the pinned `snipara-orchestrator==2.0.0` installer are removed. The CLI no longer accepts `install orchestrator`, the `orchestrator <args>` verb, or `configure --orchestrator on|off`.
 - `validateConfig` now reads an older profile carrying `"orchestrator"` in `modules` and drops the switch (backward compatible); only `snipara` and `companion` remain.
 - Plugin description, keywords, `shortDescription`, marketplace description, directory-draft, review fixtures, VERIFICATION, DISTRIBUTION, README and MIGRATION updated accordingly. Review case N2 no longer names Orchestrator.
 - `connection: "source"` and the account-free local-work setup from the earlier 2.3 line remain unchanged.
