@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
   "sourceCandidate": {
-    "baseCommit": "532e148d729d041e9fcd4bd459e2177d1c2b2e32",
-    "sourceFilesSha256": "25ff57450308dca899fb8ad6898eefd8b58fe11029118aaca3e239df1919ea96",
+    "baseCommit": "9675a5af0da1375d7da7a21f69cdbef767c6e3e7",
+    "sourceFilesSha256": "b584489c66026a422df64cf055a552f3d4d7689c0b061b5276cc1526ad6dbe45",
     "committedAtPreparation": true
   },
   "evidenceBoundary": "This inventory binds delivered bytes; separate exact qualification and pilot records control publication. No historical receipt is reused as current proof.",
-  "nativeVersion": "2.3.0-profile.29277d8d9e62",
+  "nativeVersion": "2.3.0-profile.55926e56b0f0",
   "claudeDirectoryVersion": "2.2.6",
   "native": [
     {
       "path": ".claude-plugin/plugin.json",
       "bytes": 714,
-      "sha256": "03d4dc2cc99a91fe460a518854dfffeadd4aa8851f53baea6fff62f30dfc966b",
+      "sha256": "799593e6845078e84c40151b6d7925a948cc4ef9de893cca7027a74471b8dca7",
       "mode": "100644"
     },
     {
       "path": ".codex-plugin/plugin.json",
       "bytes": 6854,
-      "sha256": "8c7c281bce4ac1954eceb4221210b32a0a192b0b0172189839007a3631a0e3e9",
+      "sha256": "c231581ac7120dda23608d1789b218723f6eda363d1ae1ba7bba7c5444a0e4a4",
       "mode": "100644"
     },
     {
@@ -125,8 +125,8 @@
     },
     {
       "path": "lib/distribution.mjs",
-      "bytes": 31987,
-      "sha256": "82c7d3d47f9376a0abd504de687a8f8ecfb66ded1e48738bd6b2007a8adf992a",
+      "bytes": 32965,
+      "sha256": "14f8f41e5250f09680256a03bd50f8681dca22c8f6635bd5dcb5cdf5d5a5c7e8",
       "mode": "100644"
     },
     {
@@ -167,8 +167,8 @@
     },
     {
       "path": "listing.json",
-      "bytes": 2967,
-      "sha256": "c2f0881917e89c70cbbeae18b5c03a0a86edc51c5fc6947ae956e1f4763d0f87",
+      "bytes": 2970,
+      "sha256": "208b1c95d4c3cce7b227189d8aed15d6a490e376f6ea26c919b1a925993620f4",
       "mode": "100644"
     },
     {
@@ -180,7 +180,7 @@
     {
       "path": "plugin.json",
       "bytes": 6973,
-      "sha256": "db55344c64941d6b323ec27df12e1b622756388e65a3f808ad50f7f7555f0347",
+      "sha256": "1d5cb5d45db7d1289ce1d4e0a96529180b18fd24be4caacfd5d15889be40e8a8",
       "mode": "100644"
     },
     {
@@ -272,11 +272,11 @@
   ],
   "archives": {
     "native": {
-      "archiveSha256": "14f663e3c0136d62841bfcba6daba29be76c65b06f5ff4bdecac80c94fffd545",
-      "archiveBytes": 112920
+      "archiveSha256": "9d2d1de53ad9dc6b262999d9c2e80528434c603b9711df806eb0ad5ace76a47d",
+      "archiveBytes": 113236
     },
     "claude-directory": {
-      "archiveSha256": "585b8f23497927e7e287b4c837f02f6db895bad6f5909ea34dd0f8eb2290e5dc",
+      "archiveSha256": "754bb35a8f6e769653f7825ad7c4b8e4e5aea3993038aaac14a71308dfde8881",
       "archiveBytes": 33328
     }
   },

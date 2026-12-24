@@ -529,7 +529,21 @@ export function exportDistribution(sourceRoot, destination, project, { desktopOn
         [MCP_SERVER_NAME]: {
           type: "streamable-http",
           url,
-          extensions: { "com.openai": { auth: { type: "oauth", client: { mode: "dcr" } } } },
+          // The portal requires the endpoints even though the server publishes
+          // them in its OAuth discovery metadata. Snipara's authorization and
+          // token routes require the resource indicator, so it is declared too.
+          extensions: {
+            "com.openai": {
+              auth: {
+                type: "oauth",
+                authorizationUrl: "https://www.snipara.com/api/oauth/authorize",
+                tokenUrl: "https://www.snipara.com/api/oauth/token",
+                registrationUrl: "https://www.snipara.com/api/oauth/register",
+                resource: url,
+                client: { mode: "dcr" },
+              },
+            },
+          },
         },
       },
     });
@@ -557,7 +571,7 @@ export function exportDistribution(sourceRoot, destination, project, { desktopOn
       join(directory, "README.md"),
       "# Snipara directory draft\n\nVersion " +
         base.version +
-        ". Hosted MCP and source context/memory skills only. Companion, installers and lifecycle hooks are excluded.\n\n**Review draft, not submitted or published.** Connection: " +
+        ". Hosted MCP and source context/memory skills only. Companion, installers and lifecycle hooks are excluded.\n\nThe connected Snipara server has tools that store or change data in Snipara: by default saving a memory, recording an end-of-task summary and applying review decisions in the team Inbox; further tools described by snipara_help can also write. The assistant uses them when you ask for it or when the task calls for a durable record, and is instructed never to store credentials.\n\n**Review draft, not submitted or published.** Connection: " +
         (project ? "review project " + project : "account MCP with explicit project selection") +
         ". Account-mode drafts select a default project in native OAuth and may tick other projects for the same connection; the optional project URL is a dedicated review fixture. The eight reviewer cases, recording, reviewer access and portal checks must be completed before official submission.\n\n[Website](" +
         interfaceFields.websiteURL +

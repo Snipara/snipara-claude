@@ -142,8 +142,17 @@ test("customer distribution uses account MCP with no review project preset", (t)
   assert.equal(result.directory.readyToSubmit, false);
   assert.deepEqual(
     read(join(root, "mcp.json")).mcpServers["snipara-plugin"].extensions["com.openai"].auth,
-    { type: "oauth", client: { mode: "dcr" } }
+    {
+      type: "oauth",
+      authorizationUrl: "https://www.snipara.com/api/oauth/authorize",
+      tokenUrl: "https://www.snipara.com/api/oauth/token",
+      registrationUrl: "https://www.snipara.com/api/oauth/register",
+      resource: "https://api.snipara.com/mcp",
+      client: { mode: "dcr" },
+    }
   );
+  assert.match(read(join(root, "plugin.json")).extensions["com.openai"].interface.longDescription, /instructed never to store credentials/);
+  assert.match(readFileSync(join(root, "README.md"), "utf8"), /tools that store or change data in Snipara/);
   const manifest = read(join(root, "plugin.json"));
   assert.equal(manifest.repository, "https://github.com/Snipara/snipara-claude");
   assert.deepEqual(manifest.extensions["com.openai"].publication.countries, []);
