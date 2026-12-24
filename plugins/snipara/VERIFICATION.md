@@ -5,7 +5,7 @@ The Orchestrator module is retired. `validateConfig` reads and drops any
 `invocation` and `installRuntime`, `install orchestrator`, the `orchestrator <args>` verb and
 `configure --orchestrator on|off` are gone. `catalog/orchestrator/` and
 `skills/orchestrator/` are removed from source. The native archive now pins
-only Companion **9.3.0**; the Python venv runtime and the pinned
+Companion **9.3.0** and the `create-snipara@3.1.4` setup package; the Python venv runtime and the pinned
 `snipara-orchestrator==2.0.0` installer are deleted. `plugin.json` keywords
 drop `orchestration`; the manifest and marketplace descriptions no longer
 mention orchestration. Backward compat is covered by

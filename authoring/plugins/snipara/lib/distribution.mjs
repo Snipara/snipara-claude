@@ -20,7 +20,7 @@ import { MCP_SERVER_NAME, readConfig, validateConfig } from "./config.mjs";
 
 const json = (path, value) => writeFileSync(path, JSON.stringify(value, null, 2) + "\n");
 const sha = (bytes) => createHash("sha256").update(bytes).digest("hex");
-export const CLAUDE_DIRECTORY_VERSION = "2.2.5";
+export const CLAUDE_DIRECTORY_VERSION = "2.2.6";
 const CLAUDE_DIRECTORY_FILES = [
   ".claude-plugin/plugin.json",
   ".mcp.json",
@@ -559,7 +559,7 @@ export function exportDistribution(sourceRoot, destination, project, { desktopOn
         base.version +
         ". Hosted MCP and source context/memory skills only. Companion, installers and lifecycle hooks are excluded.\n\n**Review draft, not submitted or published.** Connection: " +
         (project ? "review project " + project : "account MCP with explicit project selection") +
-        ". Account-mode drafts select a project in native OAuth; the optional project URL is a dedicated review fixture. The eight reviewer cases, recording, reviewer access and portal checks must be completed before official submission.\n\n[Website](" +
+        ". Account-mode drafts select a default project in native OAuth and may tick other projects for the same connection; the optional project URL is a dedicated review fixture. The eight reviewer cases, recording, reviewer access and portal checks must be completed before official submission.\n\n[Website](" +
         interfaceFields.websiteURL +
         ") · [Support](" +
         interfaceFields.supportURL +

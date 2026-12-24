@@ -72,9 +72,16 @@ context connection does not grant remote launch or cancellation authority.
 
 | Path | Purpose |
 | --- | --- |
-| `plugins/snipara` | Native `2.3.0-profile.e8bac7e331cd`; exactly 35 files, no lifecycle hooks |
-| `plugins/snipara-directory` | Claude Directory 2.2.5; exactly eight files, remote context/OAuth only |
+| `plugins/snipara` | Native `2.3.0-profile.29277d8d9e62`; exactly 35 files, no lifecycle hooks |
+| `plugins/snipara-directory` | Claude Directory 2.2.6; exactly eight files, remote context and memory over OAuth; no local code |
 | `authoring/plugins` | Authoring source and regression tests; never a Directory scan root |
+
+Claude Directory 2.2.6 states what the connected server can write: three tools
+offered by default store or change data in Snipara when the assistant calls them
+for your request, and further tools described by `snipara_help` can also write.
+`plugins/snipara-directory/README.md` gives the details. The earlier wording that
+described the package as only retrieving is removed. Connections that cover
+several projects are unchanged from 2.2.5.
 
 For Claude Directory, select only `plugins/snipara-directory`. The remote package
 contains no command hooks, packaged scripts or automatic local-folder selection.

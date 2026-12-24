@@ -47,12 +47,32 @@ managed by the host. The chosen project's access controls still apply. Project
 documents may contain personal information; the service's privacy policy covers
 their processing and retention.
 
+The connected server can also write. Three of the tools it offers to Claude by
+default store or change data in Snipara when Claude calls them for your request:
+
+- `snipara_remember_if_novel` saves a memory in your project; when a matching
+  one exists it adds a corroboration to that memory instead. It can also mark
+  older memories it replaces as superseded.
+- `snipara_end_of_task_commit` records durable outcomes from a task summary as
+  memories. Depending on what it is given, it can also add a draft decision or a
+  team handoff.
+- `snipara_inbox_review_apply` approves or rejects pending memories and draft
+  decisions in your team's review Inbox, which can cover several of the team's
+  projects. It requires a team administrator.
+
+The server has further tools, which `snipara_help` describes and Claude can call
+by name; some of them also store or change data in Snipara. Your role and the
+access controls on the project decide whether a write is accepted. The service
+also records requests, including question text, for usage and retrieval
+reporting, and a project that has turned on failure capture can save a failed
+call as a memory.
+
 This package contains Markdown instructions, JSON configuration, license text
 and one PNG icon. It has no hooks, scripts, local MCP process, package manager
-configuration, installers or local workflow runtimes. It does not read machine
-credentials, import Claude files or chat history, save conversation content,
-build user profiles or capture session memories. It retrieves knowledge already
-stored in Snipara; it does not index your local repository.
+configuration, installers or local workflow runtimes. Nothing in the package
+runs on your machine, reads machine credentials, imports Claude files or chat
+history, or indexes your local repository. Text that Claude passes to a tool,
+including a write tool, is sent to Snipara.
 
 This is the Claude Directory package. The separately distributed native plugin
 has different local capabilities and installation requirements. Directory

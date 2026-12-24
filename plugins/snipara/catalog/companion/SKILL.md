@@ -24,9 +24,10 @@ Before hosted or execution work in account mode with Snipara on, call
 `snipara_stats` on this plugin's MCP connection and compare its `project_id`
 to the explicit local profile `project`. Stop on missing configuration or
 authentication failure. On mismatch, continue only when the connection lists
-the profile project as allowed, and send it as `expected_project` with every
-call; otherwise stop and use settings to align the profile with the projects
-chosen in OAuth. Never take the project from another global MCP or
+the profile project as allowed and a `snipara_stats` call with that project as
+`expected_project` succeeds; then send it as `expected_project` with every MCP
+tool call (it is not a Companion CLI option). Otherwise stop and use settings to
+align the profile with the projects chosen in OAuth. Never take the project from another global MCP or
 an inherited environment. Local status/help remains available without this
 hosted check. With Snipara off, follow the restricted local-only behavior below.
 

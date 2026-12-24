@@ -138,4 +138,9 @@ test("directory skills have no native config, credential forwarding or automatic
     assert.match(content, /OAuth/);
   }
   assert.match(readFileSync(join(root, "skills/snipara/SKILL.md"), "utf8"), /Do not save conversation content/);
+  assert.match(readFileSync(join(root, "skills/snipara/SKILL.md"), "utf8"), /Call one only when\s+the user explicitly asks for that write/);
+  assert.match(readFileSync(join(root, "skills/snipara/SKILL.md"), "utf8"), /Never store credentials, API keys, tokens, passwords or\s+other secrets, even when asked/);
+  for (const name of ["README.md", "skills/snipara/SKILL.md", "skills/connect/SKILL.md"])
+    assert.doesNotMatch(readFileSync(join(root, name), "utf8"), /retrieval-only|read-only|read only/i);
+  assert.match(readFileSync(join(root, "README.md"), "utf8"), /snipara_remember_if_novel[\s\S]*snipara_end_of_task_commit[\s\S]*snipara_inbox_review_apply/);
 });
