@@ -10,9 +10,10 @@ Snipara service subscription is purchased separately on snipara.com.
 
 Add or connect the Snipara connector offered by Claude. Sign in through Snipara's
 OAuth flow, review the requested access and choose a project you can access.
-Claude Code connects to the bundled remote MCP declaration; in Claude chat and
-Cowork, open the plugin's Connectors tab and connect Snipara there. Reconnect to
-choose another project. No API key or local credential file is required.
+You can also tick other projects this connection may use. Claude Code connects
+to the bundled remote MCP declaration; in Claude chat and Cowork, open the
+plugin's Connectors tab and connect Snipara there. Reconnect to change that
+choice. No API key or local credential file is required.
 
 New to Snipara? Use Sign up in the connection page. If you have no project,
 choose Set up my project and connect the repository or folder you work with.
@@ -22,9 +23,10 @@ Add your own Markdown or text documents from the project's document import
 controls on the Snipara website, or use its supported repository connection.
 Check indexing before asking questions about a new source.
 
-The connection stays on the project you authorize. When you change work, choose
-the corresponding project by reconnecting. This Directory package cannot detect
-your local repository or switch projects automatically.
+The connection uses the project you authorize by default. If you ticked other
+projects, name the one you want and Claude sends it with the request; a project
+you did not tick is refused. To add one, reconnect and tick it. This Directory
+package cannot detect your local repository or switch projects on its own.
 
 Try these requests with documents already present in your project:
 

@@ -110,7 +110,8 @@ project server has a separate lifecycle and must also be disabled explicitly.
 
 Account/project profiles remain available for remote-only use. Native OAuth
 selects the project explicitly; observe it with `snipara_stats` on that profile's
-`snipara-plugin` connection before configuring local workflows. Changing projects
-requires reconnecting and selecting it in consent. These profiles do not provide
+`snipara-plugin` connection before configuring local workflows. In an account
+profile, a project not chosen or ticked in consent requires reconnecting and
+ticking it; a project profile stays on its one project. These profiles do not provide
 automatic repository isolation. Claude web and the reduced Claude Directory
 package always use explicit project selection and contain no local component.

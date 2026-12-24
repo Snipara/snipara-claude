@@ -5,13 +5,17 @@ description: Search documents already stored in an authorized Snipara project an
 
 Use this plugin's `snipara-plugin` remote MCP connection for the user's requested
 project question. Native OAuth binds the connection to the project chosen in
-consent. Check it with `snipara_stats`; report missing authorization rather than
-choosing another connection or project. Use `snipara_help` to discover tool names.
+consent, plus any other project the user ticked there. Check the default with
+`snipara_stats`; report missing authorization rather than choosing another
+connection or a project outside that list. Use `snipara_help` to discover tool
+names.
 
 Confirm the project represents the user's current work before using its context.
-If the user changes repository/project or the selection is unclear, ask them to
-reconnect or choose the intended project. Never silently continue with the last
-project. This is conversational guidance, not automatic local repo enforcement.
+If the user changes repository/project or the selection is unclear, ask which
+project they mean. For an allowed project other than the default, send its slug
+or ID as `expected_project` with every call; for any other, ask them to
+reconnect and tick it. Never silently continue with the last project. This is
+conversational guidance, not automatic local repo enforcement.
 For onboarding, retrieve `SNIPARA_USAGE.md` if present and explain how to add
 documents through Snipara's website. Its product guidance is not project evidence.
 

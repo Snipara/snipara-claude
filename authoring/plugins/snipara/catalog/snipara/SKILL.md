@@ -12,9 +12,12 @@ a shell `cd` alone does not switch the current chat. Use a fresh session on a ne
 repository unless that host's project reload is qualified.
 
 For account/project profiles, use `snipara-plugin`. Native OAuth binds it to the
-project explicitly chosen in consent. Call `snipara_stats` to observe the project
-ID and verify it against any configured runtime project. Stop on mismatch and
-reconnect through settings. These remote profiles do not enforce local repository
+project explicitly chosen in consent. An account profile may also allow other
+projects ticked there; a project profile stays on its one project. Call
+`snipara_stats` to observe the default project ID and verify it against any
+configured runtime project. To work in another allowed project, send its slug or
+ID as `expected_project` with every call. For a project the connection does not
+allow, stop and reconnect through settings. These remote profiles do not enforce local repository
 identity. Never substitute another global connection, environment project or source.
 
 - Validate with `snipara_help` and discover exact tool names. Empty resources do

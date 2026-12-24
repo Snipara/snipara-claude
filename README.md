@@ -72,8 +72,8 @@ context connection does not grant remote launch or cancellation authority.
 
 | Path | Purpose |
 | --- | --- |
-| `plugins/snipara` | Native `2.3.0-profile.3e41e11ad061`; exactly 35 files, no lifecycle hooks |
-| `plugins/snipara-directory` | Claude Directory 2.2.4; exactly eight files, remote context/OAuth only |
+| `plugins/snipara` | Native `2.3.0-profile.e8bac7e331cd`; exactly 35 files, no lifecycle hooks |
+| `plugins/snipara-directory` | Claude Directory 2.2.5; exactly eight files, remote context/OAuth only |
 | `authoring/plugins` | Authoring source and regression tests; never a Directory scan root |
 
 For Claude Directory, select only `plugins/snipara-directory`. The remote package

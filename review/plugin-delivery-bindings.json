@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
   "sourceCandidate": {
-    "baseCommit": "9b254e6f79684fc763c78a2a1b7bec00832f9c53",
-    "sourceFilesSha256": "e57f652a67da76e3906f860bb70ada22c6eb77437381f0d0dee2ea0dde7af223",
+    "baseCommit": "e66df53d09bc9925515a1ade9776770d04872682",
+    "sourceFilesSha256": "0efa5e927d9a5793fdb877177be54b14e6c22e56857b9a0b64c98c8eb4ecaf2a",
     "committedAtPreparation": true
   },
   "evidenceBoundary": "This inventory binds delivered bytes; separate exact qualification and pilot records control publication. No historical receipt is reused as current proof.",
-  "nativeVersion": "2.3.0-profile.3e41e11ad061",
-  "claudeDirectoryVersion": "2.2.4",
+  "nativeVersion": "2.3.0-profile.e8bac7e331cd",
+  "claudeDirectoryVersion": "2.2.5",
   "native": [
     {
       "path": ".claude-plugin/plugin.json",
       "bytes": 714,
-      "sha256": "0ac1ebc62e9ef5fe6d871d5a0b075295767ac0a071bc1042642eb9a976ea9979",
+      "sha256": "826e129ea1ae4c08ee1ff25391c89f029fef8cc5abc1626eb823408130afc618",
       "mode": "100644"
     },
     {
       "path": ".codex-plugin/plugin.json",
       "bytes": 6854,
-      "sha256": "e32d753d8c8acc771560efd4bce40f5175f5317a899200a8e00372d22ec57f2c",
+      "sha256": "70de2786ff6393bb094b6bc7347e84069815af3657a72e70043fdef9df3c3799",
       "mode": "100644"
     },
     {
@@ -29,8 +29,8 @@
     },
     {
       "path": "DISTRIBUTION.md",
-      "bytes": 4315,
-      "sha256": "5c575d68339ace8d58a6e31d7a580bf5179f0567fd8fe91d2233454b8c527b2d",
+      "bytes": 4365,
+      "sha256": "2c0feffa9d9c3b3e24fe8368d0fa07d2beb0bb1a8c762fa2342795ec5667b086",
       "mode": "100644"
     },
     {
@@ -53,8 +53,8 @@
     },
     {
       "path": "VERIFICATION.md",
-      "bytes": 22139,
-      "sha256": "f06b0b9094fdad4770a44c44efb96dce0835c94553b2be3501547d9441680531",
+      "bytes": 22155,
+      "sha256": "a0f6f0b303c0a821a5be0c015b24938bc5e945a8e6085b61b5155f4eb57cc80c",
       "mode": "100644"
     },
     {
@@ -65,44 +65,44 @@
     },
     {
       "path": "catalog/claude-directory/README.md",
-      "bytes": 3451,
-      "sha256": "7a2f9e1b3f0b06f3dc42df2bdf1eb37fc737587e4f5df0dded858b1ca0d97570",
+      "bytes": 3601,
+      "sha256": "9190eeab7b53ff637f5c28048e2ebfa187b106b457e935908824275e7ac78050",
       "mode": "100644"
     },
     {
       "path": "catalog/claude-directory/connect/SKILL.md",
-      "bytes": 2251,
-      "sha256": "2077cae03ef9f123884ce12490e49932d5e3c811d4d2dc49b177794ed3f65ace",
+      "bytes": 2498,
+      "sha256": "25cb2e785d4bd5e19cc445a660c4903e3cbd9efdd2c485f1cc226d21d189286c",
       "mode": "100644"
     },
     {
       "path": "catalog/claude-directory/snipara/SKILL.md",
-      "bytes": 4240,
-      "sha256": "c0942ba701a08118ffae29b633423458df0f51ef01b74c6116bc2d91e08ab863",
+      "bytes": 4446,
+      "sha256": "2b2796c8f38b40e4b068d1b787f35d8598af883f1b75097567a2349948dcc6ae",
       "mode": "100644"
     },
     {
       "path": "catalog/companion/SKILL.md",
-      "bytes": 5474,
-      "sha256": "f6a4c6b005518ac28d138d0e584f47292bd0079dc4f40def652797ec860171aa",
+      "bytes": 5618,
+      "sha256": "19e86ac8f5731f4212c273b5ddc4e37c77fb6055cab75245311719ea50db8b16",
       "mode": "100644"
     },
     {
       "path": "catalog/directory/connect/SKILL.md",
-      "bytes": 2305,
-      "sha256": "42563ea03fc581627e5ee3afbee6eaca23092bf12e540b74c5bfba8e5ebc508a",
+      "bytes": 2476,
+      "sha256": "3e378ddc2fbe5be1e358530f3a8f1510512c611b0ed424ffae6e49c7298aec8a",
       "mode": "100644"
     },
     {
       "path": "catalog/settings/SKILL.md",
-      "bytes": 7349,
-      "sha256": "0a59642967afa3c14f6f4c4bd8597a23c3c716af78a389a90a218041307933b2",
+      "bytes": 7427,
+      "sha256": "77ea26cc876927296393bbf40eef4903d6bf7b0f91d9878fb6344423ac951262",
       "mode": "100644"
     },
     {
       "path": "catalog/snipara/SKILL.md",
-      "bytes": 4855,
-      "sha256": "02dd18f5ba7d069d22ba9ed5eccf3ccf15419b9da1d069dcb6821ea9da861433",
+      "bytes": 5098,
+      "sha256": "5c33dce0a0ce27d391beb2f0d1914ee542ad6113c3d37f494c5c9e3bf080b025",
       "mode": "100644"
     },
     {
@@ -126,7 +126,7 @@
     {
       "path": "lib/distribution.mjs",
       "bytes": 31927,
-      "sha256": "dc25cbb8b91c4a88a42c52f527e70becc079df4dd5fa0d849d8c3d27fea28680",
+      "sha256": "60d12139ef5370882126a4b11c3ff8716898ee30860352ad6ed2eac409c10dd6",
       "mode": "100644"
     },
     {
@@ -167,8 +167,8 @@
     },
     {
       "path": "listing.json",
-      "bytes": 2547,
-      "sha256": "2ff730a415f605cf2844aa2fb55fa605bb4cb276b8f0537d904648c5310f2ebc",
+      "bytes": 2702,
+      "sha256": "98e62afba565952fe84a3dee1b1fe0006e5ed73a4c009e0398f8a25e9204fa30",
       "mode": "100644"
     },
     {
@@ -180,7 +180,7 @@
     {
       "path": "plugin.json",
       "bytes": 6973,
-      "sha256": "7ac3e6020f957e0e5e91fe7c29b038a641d9fad89d9a4c562bdb5745a458d08d",
+      "sha256": "0c8f625d448426823e97c9454a7fe3233133b6f719954c3ad4282b324a50a015",
       "mode": "100644"
     },
     {
@@ -203,20 +203,20 @@
     },
     {
       "path": "skills/companion/SKILL.md",
-      "bytes": 5474,
-      "sha256": "f6a4c6b005518ac28d138d0e584f47292bd0079dc4f40def652797ec860171aa",
+      "bytes": 5618,
+      "sha256": "19e86ac8f5731f4212c273b5ddc4e37c77fb6055cab75245311719ea50db8b16",
       "mode": "100644"
     },
     {
       "path": "skills/settings/SKILL.md",
-      "bytes": 7349,
-      "sha256": "0a59642967afa3c14f6f4c4bd8597a23c3c716af78a389a90a218041307933b2",
+      "bytes": 7427,
+      "sha256": "77ea26cc876927296393bbf40eef4903d6bf7b0f91d9878fb6344423ac951262",
       "mode": "100644"
     },
     {
       "path": "skills/snipara/SKILL.md",
-      "bytes": 4855,
-      "sha256": "02dd18f5ba7d069d22ba9ed5eccf3ccf15419b9da1d069dcb6821ea9da861433",
+      "bytes": 5098,
+      "sha256": "5c33dce0a0ce27d391beb2f0d1914ee542ad6113c3d37f494c5c9e3bf080b025",
       "mode": "100644"
     }
   ],
@@ -224,7 +224,7 @@
     {
       "path": ".claude-plugin/plugin.json",
       "bytes": 729,
-      "sha256": "1c669123a607b238f6241f8347055f2eafaecd0002b7f9ec3e79af90e9e6dd62",
+      "sha256": "02268e5daff555821af70030cdbed529ec935eebf5ad13b0a2ca21b05e5a750c",
       "mode": "100644"
     },
     {
@@ -247,8 +247,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3451,
-      "sha256": "7a2f9e1b3f0b06f3dc42df2bdf1eb37fc737587e4f5df0dded858b1ca0d97570",
+      "bytes": 3601,
+      "sha256": "9190eeab7b53ff637f5c28048e2ebfa187b106b457e935908824275e7ac78050",
       "mode": "100644"
     },
     {
@@ -259,25 +259,25 @@
     },
     {
       "path": "skills/connect/SKILL.md",
-      "bytes": 2251,
-      "sha256": "2077cae03ef9f123884ce12490e49932d5e3c811d4d2dc49b177794ed3f65ace",
+      "bytes": 2498,
+      "sha256": "25cb2e785d4bd5e19cc445a660c4903e3cbd9efdd2c485f1cc226d21d189286c",
       "mode": "100644"
     },
     {
       "path": "skills/snipara/SKILL.md",
-      "bytes": 4240,
-      "sha256": "c0942ba701a08118ffae29b633423458df0f51ef01b74c6116bc2d91e08ab863",
+      "bytes": 4446,
+      "sha256": "2b2796c8f38b40e4b068d1b787f35d8598af883f1b75097567a2349948dcc6ae",
       "mode": "100644"
     }
   ],
   "archives": {
     "native": {
-      "archiveSha256": "fc6fb1e8d39e0784defe8d1c9a237c024ff4d8a3627ef6b56f412b82f6ee25c5",
-      "archiveBytes": 110991
+      "archiveSha256": "99bae3361a40d8fadff81e4c1b604e47008c7ca49e8986baefa8c884e6a15032",
+      "archiveBytes": 112052
     },
     "claude-directory": {
-      "archiveSha256": "b4e2538899221381451ee243b273f8f765fb834a12b584c156949cd3be14b864",
-      "archiveBytes": 32427
+      "archiveSha256": "9c0dcb161e01ac10607116f26e15c3f5f43105d3110ea2b21843316828621a5e",
+      "archiveBytes": 32682
     }
   },
   "sourcePublicationDoesNotEstablishPortalApproval": true

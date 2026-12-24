@@ -5,16 +5,16 @@ disable-model-invocation: true
 ---
 
 Read this plugin's `../../config.json` to identify account or explicit-project
-connection mode. In account mode, native OAuth asks the user to choose one
-accessible Snipara project; no project is preset by the plugin. Ask the native client to connect or authorize Snipara using its
+connection mode. In account mode, native OAuth asks the user to choose a
+default Snipara project and lets them tick other accessible projects; no project is preset by the plugin. Ask the native client to connect or authorize Snipara using its
 standard OAuth flow. Never request a token or API key in chat or place one in a
 manifest. Do not claim authorization until a real tool request succeeds.
 
 Use this plugin's MCP connection named `snipara-plugin`.
-Once connected, call `snipara_stats` to observe the token-bound project ID,
+Once connected, call `snipara_stats` to observe the default project ID,
 then `snipara_help` to report the observed tool availability.
 Answer a sourced question only from returned project context. If authentication
-or project authorization fails, explain the observed error. Reconnect through native OAuth to choose another project in account mode.
+or project authorization fails, explain the observed error. Reconnect through native OAuth to change the default project or the allowed list in account mode.
 An explicit project-mode review fixture remains bound to its configured URL.
 Do not use another global connection or claim project selection without a
 successful tool request. Report the connection actually observed in this host;
@@ -27,8 +27,10 @@ setup project can contain `SNIPARA_USAGE.md`: retrieve it as product guidance,
 not evidence that the repository is indexed. Help the user import selected
 documents in that project's Snipara dashboard, then verify retrieval readiness.
 Do not promise direct upload unless this host exposes the exact supported tool.
-When work changes to another repository/project, stop and reconnect explicitly;
-this remote-only variant has no local source guard or automatic repo switching.
+When work changes to another repository/project, stop. If that project is in the
+list the connection announces, send it as `expected_project` with every call;
+otherwise reconnect explicitly. This remote-only variant has no local source
+guard or automatic repo switching.
 
 This directory variant contains Hosted MCP and context/memory skills. It does
 not contain Companion, lifecycle hooks, installers or access to a

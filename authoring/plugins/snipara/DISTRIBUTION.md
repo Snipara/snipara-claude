@@ -39,8 +39,9 @@ and authentication. No install or task runs at session start.
 
 ## Remote directory packages
 
-Remote OAuth chooses an accessible project explicitly and reconnects to change
-it. These packages cannot automatically observe a local repository. The Claude
+Remote OAuth chooses a default project explicitly, may allow other projects
+ticked in consent, and reconnects to change that choice. These packages cannot
+automatically observe a local repository. The Claude
 package contains only its manifest, MCP declaration, README, LICENSE, NOTICE,
 icon and two Markdown skills. It contains no hooks/scripts, runtime installers,
 environment secrets or extraction of Claude conversations/files. The previously
