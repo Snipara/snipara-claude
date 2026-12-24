@@ -1,3 +1,10 @@
+# Claude Directory 2.2.6 — 2026-12-24
+
+- The package no longer says it is retrieval-only. Anthropic's Claude Directory policy check refused 2.2.5 because the text said so while the connected Snipara server has tools that write.
+- The README now says what the server can write. Three tools offered by default store or change data in Snipara when Claude calls them for your request: `snipara_remember_if_novel` saves a memory, `snipara_end_of_task_commit` records an end-of-task summary, and `snipara_inbox_review_apply` applies review decisions in the team Inbox. Further tools described by `snipara_help` can also write, and question text is kept in retrieval records.
+- The skill calls a write tool only when you explicitly ask, says beforehand what will be stored or changed, and never writes as a side effect. It never builds user profiles or captures session memories automatically, and it refuses to store credentials, API keys, tokens, passwords or other secrets, even when asked.
+- Claude Directory package 2.2.6, with release notes in `listing.json`. The native plugin stays 2.3.0; its profile version is now `2.3.0-profile.29277d8d9e62`. Its changes are wording only: `VERIFICATION.md` names the pins (Companion 9.3.0 and `create-snipara@3.1.4`), the Companion skill states the rule for a default-project mismatch in account mode more precisely, and listing text mentions the writes. Connections work as before and no action is required.
+
 # Claude Directory 2.2.5 — 2026-12-24
 
 - Texts now describe connections that cover several projects. In the OAuth consent the user chooses a default project and may tick other projects the same connection can use; the assistant names the target project with each request (`expected_project`), and a project that was not ticked is refused until the user reconnects and ticks it. A connection made on a project URL stays on that one project.
