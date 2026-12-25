@@ -1,3 +1,11 @@
+# Directory draft for OpenAI — 2026-12-25
+
+- The directory draft (the package prepared for OpenAI's plugin directory) now declares its OAuth endpoints and resource in `mcp.json`: `authorizationUrl`, `tokenUrl`, `registrationUrl` and `resource`. OpenAI's portal requires the endpoints even though the server publishes them in its discovery metadata, and Snipara's authorization and token routes require the resource.
+- Listing text: the capability reads "Save project memory" (it said "on request"), and the description says the assistant uses the write tools when you ask for it or when the task calls for a durable record, and is instructed never to store credentials.
+- The draft README says what the connected server can write.
+- `directory-draft` is refreshed from the current export; before this it still carried older manifests and skills.
+- Claude Directory package 2.2.6 is unchanged. The native plugin stays 2.3.0; its profile version is now `2.3.0-profile.55926e56b0f0`, with no change to how it connects or runs.
+
 # Claude Directory 2.2.6 — 2026-12-24
 
 - The package no longer says it is retrieval-only. Anthropic's Claude Directory policy check refused 2.2.5 because the text said so while the connected Snipara server has tools that write.

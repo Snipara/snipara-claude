@@ -8,6 +8,10 @@
         "com.openai": {
           "auth": {
             "type": "oauth",
+            "authorizationUrl": "https://www.snipara.com/api/oauth/authorize",
+            "tokenUrl": "https://www.snipara.com/api/oauth/token",
+            "registrationUrl": "https://www.snipara.com/api/oauth/register",
+            "resource": "https://api.snipara.com/mcp",
             "client": {
               "mode": "dcr"
             }
